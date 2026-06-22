@@ -183,6 +183,7 @@ Collection of resources and projects around blockchain, DApps and cryptocurrency
     * [Aworker](https://aworker.io/) - recruitment platform on Blockchain
     * [HireMatch](https://hirematch.io/) - recruitment platform on Blockchain
 * Games / Collectibles
+    * [Block Lottos](https://blocklottos.com/games) - blockchain lottery games on Polygon and Base with wallet-signed tickets, public draw data, and agent-readable API docs
     * [CryptoKitties](https://www.cryptokitties.co/) - collect and breed digital cats
     * [CryptoPunks](https://thecryptopunks.com/) - collectible characters on the Ethereum Blockchain
     * [AXIE Infinity](https://axieinfinity.com/#) - breed, raise, and battle fantasy creatures
